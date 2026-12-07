@@ -1,0 +1,14 @@
+# Файлы среды разработки
+.idea/
+.vscode/
+*.iml
+
+# Логи и временные файлы
+*.log
+*.bak
+*.swp
+tmp_data.txt
+
+# Системные файлы
+Thumbs.db
+.DS_Store
